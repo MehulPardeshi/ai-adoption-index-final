@@ -1,0 +1,50 @@
+{
+  "run_at": "2026-10-18T09:44:42",
+  "filings": 74,
+  "ai_passages": 277,
+  "user_agent": "CMU Team5 AI-Tracker research your-email@example.edu",
+  "window": [
+    "2023-12-31",
+    "2026-06-30"
+  ],
+  "companies": [
+    "JPM",
+    "BAC",
+    "COF",
+    "WFC",
+    "SCHW",
+    "PFG",
+    "C"
+  ],
+  "strong_terms": [
+    "artificial intelligence",
+    "machine[- ]learning",
+    "generative AI",
+    "gen ?AI",
+    "large language models?",
+    "\\bLLMs?\\b",
+    "deep learning",
+    "neural networks?",
+    "natural language processing",
+    "\\bNLP\\b",
+    "chat ?bots?",
+    "\\bcopilots?\\b",
+    "agentic",
+    "AI agents?",
+    "predictive (?:analytics|models?)",
+    "computer vision",
+    "(?<![A-Za-z])AI(?![A-Za-z])"
+  ],
+  "weak_terms": [
+    "\\bautomation\\b",
+    "\\balgorithm(?:s|ic)?\\b",
+    "advanced analytics"
+  ],
+  "consolidation": {
+    "date": "2026-10-22",
+    "issue": "#53",
+    "added_filings": 18,
+    "added_passages": 32,
+    "note": "FY2023 10-K and Q1/Q2 2024 10-Q for the six PoC firms, downloaded via browser and parsed with the same html_to_paragraphs/ai_hits code; Citi not extended."
+  }
+}

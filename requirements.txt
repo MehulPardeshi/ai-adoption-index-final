@@ -1,0 +1,12 @@
+# Only packages that code in src/ actually imports. Pin versions once the
+# team's tooling choices are logged in memory/09-decisions-log.md.
+
+# src/edgar/download_sec_filings.py
+requests>=2.31
+beautifulsoup4>=4.12
+openpyxl
+
+# src/dashboard/app.py
+streamlit>=1.49
+pandas>=1.5.3
+plotly>=5.18

@@ -1,0 +1,36 @@
+{
+  "run_at": "2026-11-04T16:46:35",
+  "model": "deepseek-flash@DeepSeek-V4.1-Flash-1017",
+  "provider": "deepseek",
+  "prompt_version": "classify-v1.5",
+  "temperature": 0.0,
+  "guardrails": true,
+  "min_confidence": 0.7,
+  "ent_counts": true,
+  "passages": 110,
+  "evidence": {
+    "X": 11,
+    "N": 83,
+    "D1": 11,
+    "D2": 4,
+    "P": 1
+  },
+  "verify_status": {
+    "pass": 105,
+    "needs_review": 5
+  },
+  "usage": {
+    "calls": 89,
+    "cache_hits": 21,
+    "prompt_tokens": 240282,
+    "cached_prompt_tokens": 202752,
+    "completion_tokens": 23277,
+    "reasoning_tokens": 16373,
+    "truncated": 0
+  },
+  "labels_file": "data\\processed\\sec\\agent_labels_v1.csv",
+  "scores_file": "data\\processed\\sec\\agent_scores_v1.csv",
+  "wall_seconds": 235,
+  "new_calls": 89,
+  "seconds_per_new_call": 2.64
+}

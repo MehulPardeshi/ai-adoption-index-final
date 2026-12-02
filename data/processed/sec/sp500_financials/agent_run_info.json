@@ -1,0 +1,48 @@
+{
+  "run_at": "2026-11-21T16:12:24",
+  "model": "deepseek-flash@DeepSeek-V4.1-Flash-1017",
+  "provider": "deepseek",
+  "prompt_version": "classify-v1.5",
+  "temperature": 0.0,
+  "guardrails": true,
+  "min_confidence": 0.7,
+  "ent_counts": true,
+  "passages": 2353,
+  "evidence": {
+    "N": 1562,
+    "D2": 145,
+    "D1": 327,
+    "P": 49,
+    "X": 270
+  },
+  "verify_status": {
+    "pass": 2152,
+    "needs_review": 200,
+    "downgraded": 1
+  },
+  "usage": {
+    "calls": 59,
+    "cache_hits": 2294,
+    "prompt_tokens": 164258,
+    "cached_prompt_tokens": 137088,
+    "completion_tokens": 22579,
+    "reasoning_tokens": 17389,
+    "truncated": 0
+  },
+  "wall_seconds": 34.2,
+  "workers": 6,
+  "passages_file": "data\\interim\\sec\\sp500_financials\\ai_passages.csv",
+  "labels_file": "data\\processed\\sec\\sp500_financials\\agent_labels.csv",
+  "scores_file": "data\\processed\\sec\\sp500_financials\\agent_scores.csv",
+  "earlier_passes": [],
+  "all_passes": {
+    "passes": 1,
+    "calls": 59,
+    "prompt_tokens": 164258,
+    "cached_prompt_tokens": 137088,
+    "completion_tokens": 22579,
+    "reasoning_tokens": 17389,
+    "truncated": 0,
+    "wall_seconds": 34.2
+  }
+}
